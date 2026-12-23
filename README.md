@@ -10,6 +10,7 @@ This project showcases an **HR Analytics Dashboard** built in **Power BI** to an
 ## ⚙️ Data Preparation
 - Cleaned and transformed raw HR data using **Power Query**
 - Handled missing values and standardized column formats  
+- Removed 10 repeated employee records  
 - Created grouped categories:
   - Salary bands (*≤5k, 5k–10k, etc.*)
   - Age groups (*18–25, 26–35, etc.*)
@@ -18,7 +19,7 @@ This project showcases an **HR Analytics Dashboard** built in **Power BI** to an
 
 ## 📈 Key Metrics (DAX)
 - **Employee Count:** 1470  
-- **Attrition Count:** 238  
+- **Attrition Count:** 237  
 - **Attrition Rate:** 16%  
 - **Average Age:** 37  
 - **Average Salary:** 6.5K  
@@ -48,7 +49,7 @@ This project showcases an **HR Analytics Dashboard** built in **Power BI** to an
 - Highest attrition occurs in the **26–35 age group**
 - Employees earning **≤5k salary** have the highest turnover
 - Most attrition happens within the **first 2 years**
-- **Research Scientists** show the highest attrition among roles
+- **Laboratory Technicians** had the most leavers of any role (62), while **Sales Representatives** had the highest rate: 33 of 83 left (40%)
 
 ---
 
@@ -60,7 +61,7 @@ This project showcases an **HR Analytics Dashboard** built in **Power BI** to an
 ---
 
 ## 🚀 How to Use
-1. Open the `.pbix` file in Power BI Desktop  
+1. Open the `.pbix` file in Power BI Desktop. To refresh the data, set the `DataFile` parameter to the path of `HR_Data.xlsx` on your computer  
 2. Use filters to explore attrition trends  
 3. Interact with visuals for deeper insights  
 
@@ -77,6 +78,6 @@ This project demonstrates:
 
 ## 👤 Author
 **Xavier Veloso**  
-- 🌐 Portfolio: https://xlavel.github.io/XavierVeloso.github.io/  
+- 🌐 Portfolio: https://xavierveloso.com/  
 - 💼 LinkedIn: https://www.linkedin.com/in/xavierveloso/  
 - 💻 GitHub: https://github.com/XLAVel  
