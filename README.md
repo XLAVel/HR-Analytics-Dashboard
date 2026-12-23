@@ -60,10 +60,10 @@ This project showcases an **HR Analytics Dashboard** built in **Power BI** to an
 
 ---
 
-## 🚀 How to Use
-1. Open the `.pbix` file in Power BI Desktop. To refresh the data, set the `DataFile` parameter to the path of `HR_Data.xlsx` on your computer  
-2. Use filters to explore attrition trends  
-3. Interact with visuals for deeper insights  
+## 📂 Files
+- `HR_Data.pdf` and `HR_Data.jpg`: the dashboard  
+- `HR_Analytics_Dashboard_Portfolio.pdf`: one-page summary  
+- `HR_Data.xlsx`: the source data  
 
 ---
 
